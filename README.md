@@ -3,24 +3,24 @@
 val CommanderTvis = lazybones {
     name = "Iaroslav Postovalov"
     location = Germany.Hannover
-    links("postovalovya@gmail.com", "linkedin.com/in/iaroslav-postovalov")
+    email = "postovalovya@gmail.com"
+    links(website = "https://commandertvis.github.io/", linkedin = "linkedin.com/in/iaroslav-postovalov")
 
     work {
-        ChromaWay / CompilerDeveloper   // Rell lang
-        formerly(JetBrains)             // Kotlin compiler, K2
-        formerly(JetBrainsResearch)     // KMath, nuclear physics methods
+        formerly(ChromaWay / CompilerDeveloper) // Rell lang
+        formerly(JetBrains)                     // Kotlin compiler, K2
+        formerly(JetBrainsResearch)             // KMath, nuclear physics methods
     }
 
     education {
-        ConstructorUniversity / `BSc CS` // 2023–2027
+        ConstructorUniversity / `BSc ACS` // 2023–2027
     }
 
     stack(Kotlin, Compilers, JVM, C, Git)
 
     hobbies(
-        theremin,
-        bouldering,
-        cooking.seriously(),
+        Cooking.seriously(),
+        ChineseTea,
     )
 }
 ```
